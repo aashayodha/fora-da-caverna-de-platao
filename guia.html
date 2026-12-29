@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Guia prático | Fora da caverna</title>
+<link rel="stylesheet" href="estatico/estilo.css">
+</head>
+<body data-pagina="guia">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo"><div class="faixa"><p class="marca"><a href="index.html">Fora da caverna</a></p><p class="selo">Exercício com dados fictícios</p>
+<nav aria-label="Principal"><ul><li><a href="index.html">Início</a></li><li><a href="caverna.html">A caverna</a></li><li><a href="ssm.html">Entenda a SSM</a></li><li><a href="caso.html">Exemplo: a alta</a></li><li><a href="guia.html" aria-current="page">Guia prático</a></li><li><a href="figura.html">Exercício</a></li><li><a href="ia.html">Tutorial de IA</a></li><li><a href="referencias.html">Referências</a></li><li><a href="sobre.html">Privacidade e acessibilidade</a></li></ul></nav></div></header>
+<main id="conteudo" tabindex="-1">
+
+<h1>Guia prático</h1>
+<p class="abre">Dicas para consultar enquanto você faz o exercício. Não precisa ler tudo de uma vez.</p>
+<nav class="indice" aria-label="Nesta página"><ul><li><a href="#areas">Exemplos por área</a></li><li><a href="#desenhar">Desenhar a figura rica</a></li><li><a href="#grupo">Conversar em grupo</a></li><li><a href="#cultura">Pessoas, cultura e poder</a></li><li><a href="#visoes">Duas visões</a></li><li><a href="#ambiente-e">O E em três camadas</a></li><li><a href="#lean">SSM e Lean</a></li><li><a href="#conferir">Lista de conferência</a></li></ul></nav>
+<h2 id="areas">Exemplos por área</h2>
+<p>Escolha uma área para ver uma situação inventada, a mudança possível e as visões em conflito.</p>
+<div class="cenario"><div class="campo"><label for="area">Área</label><select id="area"></select></div><div id="area-cartao" aria-live="polite"></div><p><button type="button" class="botao claro" id="usar-area">Usar no meu exercício</button></p></div>
+<details><summary>Ver todas as áreas em uma tabela</summary><div id="area-tabela"></div></details>
+<h2 id="desenhar">Como desenhar uma figura rica</h2>
+<p>Não existe uma técnica única. O valor está na conversa que o desenho provoca, e não na beleza do traço.</p>
+<div class="rolagem" role="region" aria-label="O que deve aparecer na figura" tabindex="0"><table><caption>O que deve aparecer na figura</caption><thead><tr><th scope="col">Elemento</th><th scope="col">Como desenhar</th><th scope="col">Exemplo</th></tr></thead><tbody><tr><th scope="row">Pessoas</th><td>Bonecos com a função</td><td>Paciente, enfermagem, farmácia</td></tr><tr><th scope="row">Caminhos</th><td>Setas</td><td>A receita que segue para a farmácia</td></tr><tr><th scope="row">Preocupações</th><td>Balões de fala</td><td>“Ninguém me avisou a hora”</td></tr><tr><th scope="row">Conflitos</th><td>Raio ou sinal de ×</td><td>Dois setores querem o mesmo leito</td></tr><tr><th scope="row">Dúvidas</th><td>Ponto de interrogação</td><td>Quem coordena a saída?</td></tr><tr><th scope="row">Ambiente externo</th><td>Faixa na borda</td><td>Leis, Anvisa, ANS, conselhos</td></tr></tbody></table></div>
+<h3>Passo a passo em grupo</h3>
+<ol><li><strong>Escreva a situação, e não a solução.</strong> “A alta demora”, e não “falta um sistema”.</li><li><strong>Convide áreas diferentes.</strong> Inclua quem faz o trabalho e, se possível, pacientes e familiares.</li><li><strong>Combine as regras.</strong> Ninguém será punido pelo que disser. Nenhum dado de paciente entra no papel.</li><li><strong>Desenhe o caminho.</strong> Etapas, tempo de trabalho e tempo de espera.</li><li><strong>Ponha as pessoas e as falas.</strong></li><li><strong>Marque conflitos, dúvidas e riscos.</strong></li><li><strong>Conte a história em voz alta.</strong> Os outros corrigem e completam.</li><li><strong>Mostre a quem não participou</strong> e pergunte: “O que falta aqui?”</li></ol>
+<h3>Erros comuns</h3>
+<ul><li>Fazer um fluxograma e perder conflitos e sentimentos.</li><li>Desenhar sozinho e apresentar pronto.</li><li>Ouvir só as chefias.</li><li>Esconder temas difíceis, como disputa de poder ou falta de pessoal.</li><li>Usar a figura para apontar culpados.</li></ul>
+<h2 id="grupo">Como conversar em grupo</h2>
+<p>Uma boa forma é o <strong>grupo focal</strong>: uma conversa com um tema definido e uma pessoa que modera. A troca entre os participantes faz parte do método (<a href="referencias.html#n-kit">Kitzinger, 1995</a>).</p>
+<div class="rolagem" role="region" aria-label="Roteiro sugerido de 60 minutos, com 4 a 8 pessoas" tabindex="0"><table><caption>Roteiro sugerido de 60 minutos, com 4 a 8 pessoas</caption><thead><tr><th scope="col">Tempo</th><th scope="col">Etapa</th><th scope="col">Pergunta de quem modera</th></tr></thead><tbody><tr><th scope="row">5 min</th><td>Combinar regras</td><td>“Podemos discordar aqui?”</td></tr><tr><th scope="row">10 min</th><td>Contar o caso</td><td>“O que aconteceu, hora a hora?”</td></tr><tr><th scope="row">15 min</th><td>Traçar o caminho</td><td>“Onde a pessoa espera?”</td></tr><tr><th scope="row">15 min</th><td>Pôr as pessoas</td><td>“O que cada um pensa aqui?”</td></tr><tr><th scope="row">10 min</th><td>Marcar riscos</td><td>“Quem pode se ferir?”</td></tr><tr><th scope="row">5 min</th><td>Conferir</td><td>“O que ainda falta?”</td></tr></tbody></table></div>
+<ul><li>Fale do processo, e não da pessoa.</li><li>A chefia fala por último.</li><li>Combine o que pode ser contado fora da sala.</li><li>Pergunte a quem ainda não falou. O silêncio também é um dado.</li><li>Se for pesquisa científica, consulte antes o Comitê de Ética em Pesquisa.</li></ul>
+<h2 id="cultura">Pessoas, cultura e poder</h2>
+<p>A SSM propõe três análises simples para entender o contexto (<a href="referencias.html#m-cp">Checkland; Poulter, 2006</a>).</p>
+<ol class="ciclo"><li><h3>A intervenção</h3><p>Quem pediu o estudo? Quem vai conduzir? Quem será afetado?</p></li><li><h3>A cultura</h3><p>Quais são os papéis, os valores e as regras que ninguém escreveu?</p></li><li><h3>A política</h3><p>Quem influencia as decisões? Por cargo, conhecimento, orçamento ou informação?</p></li></ol>
+<h2 id="visoes">Quando há duas visões fortes, faça dois CATWOEs</h2>
+<div class="rolagem" role="region" aria-label="A mesma alta, duas visões" tabindex="0"><table><caption>A mesma alta, duas visões</caption><thead><tr><th scope="col">Letra</th><th scope="col">Gestão de leitos</th><th scope="col">Família</th></tr></thead><tbody><tr><th scope="row">W: visão de mundo</th><td>Leito parado impede outro atendimento</td><td>Sair cedo sem preparo traz risco</td></tr><tr><th scope="row">T: transformação</th><td>De leito ocupado para leito disponível</td><td>De família insegura para família preparada</td></tr></tbody></table></div>
+<p>Nenhuma está errada. Uma <strong>acomodação</strong> possível é medir ao mesmo tempo o tempo de saída e a compreensão dos cuidados. Acomodar não é todos pensarem igual: é achar uma mudança com a qual todos consigam conviver.</p>
+<h2 id="ambiente-e">O E do CATWOE em três camadas</h2>
+<p>O E reúne o que o grupo não controla e, mesmo assim, interfere. Quanto mais longe do centro, menor o poder de mudar.</p>
+<div class="camadas"><p><strong>1. Leis, regulação e sociedade.</strong> Cumprir ou se adaptar. Direitos do paciente, Anvisa, ANS, conselhos, LGPD, renda, transporte, deficiência.</p><div><p><strong>2. Contratos, financiamento e parceiros.</strong> É possível negociar. Operadoras, fornecedores, sindicatos.</p><div><p><strong>3. A própria instituição.</strong> Os donos podem rever. Normas internas, espaço, sistemas, escala, comunicação, cultura.</p><div><p><strong>T: o que a equipe pode mudar</strong></p></div></div></div></div>
+<h3>É mesmo ambiente? Faça três perguntas, nesta ordem</h3>
+<ol><li><strong>O grupo muda isso sozinho?</strong> Se sim, é parte de T.</li><li><strong>Alguém identificado pode autorizar?</strong> Se sim, registre em O.</li><li><strong>Ninguém do grupo controla, mas interfere?</strong> Então é E.</li></ol>
+<h3>Dê um tipo a cada item</h3>
+<p>Uma lista de leis não ajuda a decidir. Diga o que cada item é e o que fazer com ele.</p>
+<div class="rolagem" role="region" aria-label="Três tipos de item do E" tabindex="0"><table><caption>Três tipos de item do E</caption><thead><tr><th scope="col">Tipo</th><th scope="col">O que significa</th><th scope="col">Exemplo</th></tr></thead><tbody><tr><th scope="row">Fixo</th><td>Precisa ser cumprido</td><td>Lei em vigor</td></tr><tr><th scope="row">Negociável</th><td>Muda com acordo ou autorização</td><td>Contrato, norma interna</td></tr><tr><th scope="row">Facilitador</th><td>Ajuda a mudança</td><td>Equipe já treinada, programa de apoio</td></tr></tbody></table></div>
+<p>Ao citar uma norma, confira se ela está em vigor e se vale para o seu tipo de serviço. O jurídico e a área técnica precisam validar.</p>
+<h2 id="lean">SSM e Lean: um escolhe, o outro testa</h2>
+<div class="rolagem" role="region" aria-label="O que cada um faz" tabindex="0"><table><caption>O que cada um faz</caption><thead><tr><th scope="col">Aspecto</th><th scope="col">SSM</th><th scope="col">Lean na saúde</th></tr></thead><tbody><tr><th scope="row">Pergunta</th><td>Que mudança faz sentido para as pessoas?</td><td>Como fazer o processo fluir melhor?</td></tr><tr><th scope="row">Ponto forte</th><td>Conflitos, contexto e visões diferentes</td><td>Medir, padronizar e reduzir a espera</td></tr><tr><th scope="row">Risco quando usado sozinho</th><td>Boa conversa sem ação</td><td>Acelerar o processo errado</td></tr></tbody></table></div>
+<p>O caminho: figura rica, CATWOE e ambiente. Depois, a pergunta: <strong>é desejável e viável?</strong> Se não for, volte ao CATWOE. Se for, desenhe o novo caminho, faça um teste pequeno e meça.</p>
+<p class="alerta"><strong>Nunca trate como desperdício uma etapa que protege alguém.</strong> Dupla checagem, consentimento e registro podem melhorar, mas não podem ser cortados sem análise técnica e legal.</p>
+<h3>Três perguntas para medir</h3>
+<ul><li><strong>Eficácia:</strong> o resultado esperado aconteceu?</li><li><strong>Eficiência:</strong> aconteceu com o mínimo de recursos?</li><li><strong>Efetividade:</strong> ajudou no objetivo maior, a longo prazo?</li></ul>
+<p>Acompanhe também o que não pode piorar. Um ganho em um setor não deve esconder uma perda em outro.</p>
+<h2>Quando usar e quando não usar</h2>
+<div class="compara"><div><h3>Use a SSM</h3><p>Há opiniões diferentes, várias áreas ou tentativas anteriores que não funcionaram.</p></div><div><h3>Não use</h3><p>Diante de um risco imediato, aja primeiro. Se a causa e a solução já são conhecidas e aceitas, escolha um método mais simples.</p></div></div>
+<h2 id="conferir">Lista de conferência</h2>
+<p>Marque o que já está pronto no seu exercício. As marcas ficam só neste navegador.</p>
+<fieldset class="etapa"><legend>Antes de gerar o PDF</legend><p class="confirmar"><input type="checkbox" id="chk1" data-chk="chk1"><label for="chk1">A figura mostra pessoas, caminhos, conflitos e ambiente externo.</label></p><p class="confirmar"><input type="checkbox" id="chk2" data-chk="chk2"><label for="chk2">Pensei em quem faz o trabalho e em quem é cuidado.</label></p><p class="confirmar"><input type="checkbox" id="chk3" data-chk="chk3"><label for="chk3">T descreve a mesma coisa em dois estados: de… para…</label></p><p class="confirmar"><input type="checkbox" id="chk4" data-chk="chk4"><label for="chk4">W está escrita como crença, e não como meta.</label></p><p class="confirmar"><input type="checkbox" id="chk5" data-chk="chk5"><label for="chk5">C inclui quem pode perder com a mudança.</label></p><p class="confirmar"><input type="checkbox" id="chk6" data-chk="chk6"><label for="chk6">Cada item do E tem um tipo: fixo, negociável ou facilitador.</label></p><p class="confirmar"><input type="checkbox" id="chk7" data-chk="chk7"><label for="chk7">Cada risco importante tem uma barreira e uma função responsável.</label></p><p class="confirmar"><input type="checkbox" id="chk8" data-chk="chk8"><label for="chk8">Há um indicador, um prazo e um sinal para parar o teste.</label></p><p class="confirmar"><input type="checkbox" id="chk9" data-chk="chk9"><label for="chk9">A mudança não corta uma etapa que protege pessoas.</label></p><p class="confirmar"><input type="checkbox" id="chk10" data-chk="chk10"><label for="chk10">Tudo o que escrevi é fictício.</label></p></fieldset><p class="progresso" id="chk-total" role="status"></p>
+<p class="nota">Página adaptada de um guia do mesmo autor sobre SSM na saúde (Silva, 15 de dezembro de 2026, material não publicado).</p>
+<p><a class="botao" href="figura.html">Ir para o exercício</a></p>
+</main>
+<footer class="rodape"><div class="faixa-rodape">
+<section aria-labelledby="rod-autor"><h2 id="rod-autor">Responsável pelo conteúdo</h2><p><strong>Antonio Sergio da Silva</strong></p><p>Médico (CRM-SP 76854), administrador (CRA-SP 5-000065) e estatístico (CONRE-3 11348). Doutorando em Engenharia de Produção na UFF.</p><p><a href="https://www.linkedin.com/in/ansesi-analytics" target="_blank" rel="noopener noreferrer">Perfil no LinkedIn<span class="oculto-visual"> (nova aba)</span></a></p></section>
+<section aria-labelledby="rod-mat"><h2 id="rod-mat">Sobre este material</h2><p>Apoio para quem já assistiu à aula de SSM. Caso, pessoas e unidade são fictícios, inspirados em contextos reais.</p><p>Não orienta alta, remédios ou tratamento e não substitui protocolos. Só o órgão competente declara infração.</p></section>
+<section aria-labelledby="rod-como"><h2 id="rod-como">Como foi feito</h2><p>Construído com a ajuda do Claude, inteligência artificial da Anthropic. A responsabilidade pelo conteúdo é do autor.</p><p>Versão para teste, dezembro de 2026.</p><p><a href="referencias.html">Referências</a><br><a href="sobre.html">Privacidade e acessibilidade</a></p></section>
+</div></footer>
+<div id="aviso" role="status" aria-live="polite"></div>
+<script src="estatico/referencias.js"></script>
+<script src="estatico/app.js"></script>
+</body>
+</html>

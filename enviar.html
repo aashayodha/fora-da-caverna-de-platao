@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Exercício 4: PDF e e-mail | Fora da caverna</title>
+<link rel="stylesheet" href="estatico/estilo.css">
+</head>
+<body data-pagina="enviar">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo"><div class="faixa"><p class="marca"><a href="index.html">Fora da caverna</a></p><p class="selo">Exercício com dados fictícios</p>
+<nav aria-label="Principal"><ul><li><a href="index.html">Início</a></li><li><a href="caverna.html">A caverna</a></li><li><a href="ssm.html">Entenda a SSM</a></li><li><a href="caso.html">Exemplo: a alta</a></li><li><a href="guia.html">Guia prático</a></li><li><a href="figura.html" class="no-grupo">Exercício</a></li><li><a href="ia.html">Tutorial de IA</a></li><li><a href="referencias.html">Referências</a></li><li><a href="sobre.html">Privacidade e acessibilidade</a></li></ul></nav></div></header>
+<main id="conteudo" tabindex="-1">
+<div class="so-tela"><nav class="trilha" aria-label="Etapas do exercício"><ol><li><a href="figura.html">1. Figura de hoje</a></li><li><a href="catwoe.html">2. CATWOE</a></li><li><a href="depois.html">3. Figura depois</a></li><li><a href="enviar.html" aria-current="step">4. PDF e e-mail</a></li></ol></nav>
+<h1>4. Gere o PDF e envie</h1>
+<p class="abre">O aplicativo prepara tudo. Quem salva, anexa e envia é você.</p>
+<p id="progresso" class="progresso"></p><ul id="faltam"></ul>
+<h2>Confira os dados</h2>
+<div class="confirmar"><input type="checkbox" id="ficticio" aria-describedby="ficticio-e"><label for="ficticio">Confirmo que a situação é fictícia e que não escrevi nomes, dados de pacientes nem informações internas.</label></div><p class="erro" id="ficticio-e" role="alert"></p>
+<h2>Salve o PDF</h2><p>Na janela que abrir, escolha <strong>Salvar como PDF</strong>. No celular, use a opção de compartilhar ou salvar.</p>
+<p><button type="button" class="botao" id="imprimir">Gerar o PDF</button> <button type="button" class="botao claro" id="baixar-txt">Baixar em texto simples</button></p>
+<h2>Envie por e-mail</h2>
+<div class="campo"><label for="para">E-mail de quem conduziu a aula (opcional)</label><p class="dica" id="para-d">O endereço está no convite que você recebeu. Ele não fica salvo aqui.</p><input id="para" type="email" autocomplete="off" aria-describedby="para-d para-e"><p class="erro" id="para-e" role="alert"></p></div>
+<p><button type="button" class="botao" id="email">Abrir mensagem pronta</button> <button type="button" class="botao claro" id="copiar-msg">Copiar a mensagem</button></p>
+<p><strong>Lembre-se de anexar o PDF.</strong> Por segurança, o navegador não anexa sozinho.</p>
+<div class="alerta"><h3>Seus dados no e-mail</h3><p>Ao enviar, você compartilha seu nome e seu endereço de e-mail com quem conduziu a aula. O uso é apenas <strong>comentar o seu exercício</strong>. O envio é opcional, e não enviar não traz prejuízo. Você pode pedir que a mensagem seja apagada. <a href="sobre.html">Saiba mais</a></p></div>
+<h2>Veja como vai ficar</h2></div>
+<div id="documento" class="documento"></div>
+</main>
+<footer class="rodape"><div class="faixa-rodape">
+<section aria-labelledby="rod-autor"><h2 id="rod-autor">Responsável pelo conteúdo</h2><p><strong>Antonio Sergio da Silva</strong></p><p>Médico (CRM-SP 76854), administrador (CRA-SP 5-000065) e estatístico (CONRE-3 11348). Doutorando em Engenharia de Produção na UFF.</p><p><a href="https://www.linkedin.com/in/ansesi-analytics" target="_blank" rel="noopener noreferrer">Perfil no LinkedIn<span class="oculto-visual"> (nova aba)</span></a></p></section>
+<section aria-labelledby="rod-mat"><h2 id="rod-mat">Sobre este material</h2><p>Apoio para quem já assistiu à aula de SSM. Caso, pessoas e unidade são fictícios, inspirados em contextos reais.</p><p>Não orienta alta, remédios ou tratamento e não substitui protocolos. Só o órgão competente declara infração.</p></section>
+<section aria-labelledby="rod-como"><h2 id="rod-como">Como foi feito</h2><p>Construído com a ajuda do Claude, inteligência artificial da Anthropic. A responsabilidade pelo conteúdo é do autor.</p><p>Versão para teste, dezembro de 2026.</p><p><a href="referencias.html">Referências</a><br><a href="sobre.html">Privacidade e acessibilidade</a></p></section>
+</div></footer>
+<div id="aviso" role="status" aria-live="polite"></div>
+<script src="estatico/referencias.js"></script>
+<script src="estatico/app.js"></script>
+</body>
+</html>

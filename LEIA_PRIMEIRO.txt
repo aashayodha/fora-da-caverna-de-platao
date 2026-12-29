@@ -1,0 +1,15 @@
+FORA DA CAVERNA: MATERIAL DE APOIO À AULA DE SSM
+
+Para que serve: exercício para aprender a usar a SSM, feito depois da aula.
+Como abrir: dê dois cliques em index.html. Funciona sem internet e sem instalação.
+Para compartilhar: envie a pasta inteira, não só um arquivo.
+
+A pessoa revisa a SSM, vê o exemplo da alta, faz o exercício, salva um PDF e envia por e-mail.
+O aplicativo não recebe nem envia dados. As respostas ficam só no navegador de quem usa.
+Use sempre dados fictícios.
+
+Antes de usar com a turma:
+- defina quem recebe os e-mails e quando serão apagados;
+- peça o aval do encarregado de dados e da área de comunicação;
+- teste com pessoas com deficiência.
+- avise a turma: ninguém deve usar casos, nomes, leitos ou receitas reais.

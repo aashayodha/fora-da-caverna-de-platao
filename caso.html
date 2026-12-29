@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Exemplo: a alta | Fora da caverna</title>
+<link rel="stylesheet" href="estatico/estilo.css">
+</head>
+<body data-pagina="caso">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo"><div class="faixa"><p class="marca"><a href="index.html">Fora da caverna</a></p><p class="selo">Exercício com dados fictícios</p>
+<nav aria-label="Principal"><ul><li><a href="index.html">Início</a></li><li><a href="caverna.html">A caverna</a></li><li><a href="ssm.html">Entenda a SSM</a></li><li><a href="caso.html" aria-current="page">Exemplo: a alta</a></li><li><a href="guia.html">Guia prático</a></li><li><a href="figura.html">Exercício</a></li><li><a href="ia.html">Tutorial de IA</a></li><li><a href="referencias.html">Referências</a></li><li><a href="sobre.html">Privacidade e acessibilidade</a></li></ul></nav></div></header>
+<main id="conteudo" tabindex="-1">
+
+<h1>Exemplo: a alta de Seu Benedito</h1><p class="nota">É o caso da aula. Reveja a história e depois veja o exercício já preenchido.</p>
+<p class="abre">Seu Benedito tem 74 anos, é aposentado e mora com a filha, Lúcia. Ele ficou quatro dias internado e hoje vai para casa.</p>
+<p>O médico assina a alta às 9h. Às 16h, ele ainda está no leito. No pronto atendimento, outra pessoa espera por essa cama. <strong>Sua missão: descobrir o que aconteceu nessas sete horas.</strong></p>
+<p class="nota">Benedito, Lúcia, as outras pessoas e o hospital são inventados. Os horários e os tempos também.</p>
+<div class="campo"><label for="pistas">Minhas pistas (opcional)</label><textarea id="pistas" data-campo="pistas" rows="3" maxlength="600"></textarea></div>
+<section class="visita" id="v1" aria-labelledby="v1-t"><h2 id="v1-t" tabindex="-1">9h: a alta é assinada</h2>
+<blockquote>“Posso ir embora?”</blockquote><ul><li>Medicina: “Dei a alta às 9h. Minha parte está feita.”</li><li>Direção: “Alta às 9h. Meta batida!”</li><li>Seu Benedito arruma a mala sozinho.</li></ul>
+<dl class="numeros"><div><dt>Desde a assinatura da alta</dt><dd>Alguns minutos</dd></div><div><dt>Onde ele está</dt><dd>No leito</dd></div><div><dt>O que o painel mostra</dt><dd>Alta concluída</dd></div></dl>
+<details><summary>Ver a pista que se perdeu</summary><p>Ele também perguntou: “Quem me explica os remédios?” Ninguém respondeu.</p></details>
+<p class="seguir"><button type="button" class="botao" data-proximo="v2">Seguir para 13h</button></p></section><section class="visita" id="v2" aria-labelledby="v2-t" data-oculto><h2 id="v2-t" tabindex="-1">13h: a receita chega à farmácia</h2>
+<blockquote>“Cadê a receita?”</blockquote><ul><li>Farmácia: “A receita só chegou às 13h.”</li><li>Enfermagem: “Falta maqueiro e só há um elevador.”</li><li>Lúcia, por telefone: “Ninguém avisou a hora. Estou no trabalho.”</li></ul>
+<dl class="numeros"><div><dt>Desde a assinatura da alta</dt><dd>4 horas</dd></div><div><dt>Onde ele está</dt><dd>No leito</dd></div><div><dt>O que o painel mostra</dt><dd>Alta concluída</dd></div></dl>
+<details><summary>Ver a pista que se perdeu</summary><p>A receita estava certa. Mas ninguém comparou com os remédios que ele já tomava em casa.</p></details>
+<p class="seguir"><button type="button" class="botao" data-proximo="v3">Seguir para 16h</button></p></section><section class="visita" id="v3" aria-labelledby="v3-t" data-oculto><h2 id="v3-t" tabindex="-1">16h: ele sai do hospital</h2>
+<blockquote>“Limpa rápido! O pronto atendimento está ligando.”</blockquote><ul><li>Orientação: 10 minutos, com pressa e sem registro.</li><li>Transporte: um maqueiro para cinco saídas na mesma hora.</li><li>Higiene: o leito só fica pronto às 18h.</li></ul>
+<dl class="numeros"><div><dt>Desde a assinatura da alta</dt><dd>7 horas</dd></div><div><dt>Onde ele está</dt><dd>A caminho de casa</dd></div><div><dt>O que o painel mostra</dt><dd>Alta concluída</dd></div></dl>
+<details><summary>Ver a pista que se perdeu</summary><p>Cada etapa tinha um responsável. O caminho inteiro, não. Ninguém sabia dizer quem coordenava a saída.</p></details>
+<p class="seguir"><button type="button" class="botao" data-proximo="pare">Parar e pensar</button></p></section>
+<section class="visita pare" id="pare" aria-labelledby="pare-t" data-oculto><h2 id="pare-t" tabindex="-1">Pare. O que você perguntaria agora?</h2>
+<p>O atraso não era novo. O hospital já tinha tentado meta de horário, painel colorido, mais um maqueiro, senha na farmácia e mensagem para a família. O atraso continuou.</p>
+<div class="campo"><label for="pergunta">Se você estivesse lá, que pergunta faria antes de propor a sexta solução?</label><p class="dica" id="pergunta-d">Uma pergunta só. Não existe resposta errada.</p><textarea id="pergunta" data-campo="pergunta" rows="2" maxlength="200" aria-describedby="pergunta-d pergunta-e"></textarea><p class="erro" id="pergunta-e" hidden>Escreva a sua pergunta ou escolha “Prefiro só pensar”.</p></div>
+<p class="seguir"><button type="button" class="botao" id="ver-domingo">Ver o que aconteceu no terceiro dia</button> <button type="button" class="botao claro" id="so-pensar">Prefiro só pensar</button></p></section>
+<section class="visita grave" id="v4" aria-labelledby="v4-t" data-oculto><h2 id="v4-t" tabindex="-1">Terceiro dia: ele volta</h2>
+<ul><li>Em casa, Seu Benedito tomou o remédio antigo e o novo.</li><li>Os dois tinham nomes diferentes e faziam a mesma coisa.</li><li>No painel, a alta dele continua verde: “concluída”.</li></ul>
+<p>A pergunta do hospital era “como sair mais rápido?”. Agora é outra: <strong>“como sair com segurança?”</strong></p>
+<p class="destaque">Rapidez sem cuidado só muda o lugar da espera.</p>
+<div class="compara"><div><h3>A sua pergunta</h3><p id="minha-pergunta"></p></div><div><h3>A pergunta que ninguém fez</h3><p>“Por que a saída só começa a ser planejada no dia da alta?”</p></div></div>
+<h3>Cinco soluções certas para cinco pedaços do problema</h3>
+<div class="rolagem" role="region" aria-label="O que cada setor já tinha tentado" tabindex="0"><table><caption>O que cada setor já tinha tentado</caption><thead><tr><th scope="col">Quem propôs</th><th scope="col">Solução rápida</th><th scope="col">O que continuou igual</th></tr></thead><tbody><tr><th scope="row">Direção</th><td>Meta: alta antes das 10h</td><td>A alta sai às 9h; a pessoa, às 16h</td></tr><tr><th scope="row">Tecnologia</th><td>Painel colorido de leitos</td><td>Mostra o atraso, e não o motivo</td></tr><tr><th scope="row">Enfermagem</th><td>Mais um maqueiro</td><td>Ele espera a receita junto com o paciente</td></tr><tr><th scope="row">Farmácia</th><td>Senha para a alta</td><td>A receita continua chegando às 13h</td></tr><tr><th scope="row">Relacionamento</th><td>Mensagem para a família</td><td>Avisa da alta, mas não da hora de buscar</td></tr></tbody></table></div>
+<h3>O que a linha do tempo revelou</h3>
+<p>Das 9h às 16h passaram 420 minutos. Só 70 foram de trabalho com o paciente, ou 17%. A maior espera, de 225 minutos, vinha antes da farmácia. E a queixa de todos era o maqueiro.</p>
+<p>O VSM mostra <strong>onde</strong> o tempo para. A figura rica mostra <strong>por quê</strong>. <a href="ssm.html#vsm">Entenda o VSM</a>.</p>
+<h3>Planejar a saída ajuda?</h3>
+<p>Uma revisão de 33 estudos concluiu que um plano de alta individual provavelmente reduz um pouco o tempo de internação e as reinternações de pessoas idosas com doenças clínicas (<a href="referencias.html#n-gon">Gonçalves-Bradley et al., 2022</a>). O efeito é pequeno. Por isso, é preciso medir em cada lugar.</p>
+<h3>E no seu setor?</h3><p>Cada profissional fez a sua parte, e ninguém cuidou do todo. A pergunta é sobre o caminho, e não sobre a culpa de alguém. Que frase todos repetem no seu setor? Ela pode ser a sombra.</p>
+<p><a class="botao" href="exemplo.html">Ver o exercício pronto deste caso</a></p></section>
+</main>
+<footer class="rodape"><div class="faixa-rodape">
+<section aria-labelledby="rod-autor"><h2 id="rod-autor">Responsável pelo conteúdo</h2><p><strong>Antonio Sergio da Silva</strong></p><p>Médico (CRM-SP 76854), administrador (CRA-SP 5-000065) e estatístico (CONRE-3 11348). Doutorando em Engenharia de Produção na UFF.</p><p><a href="https://www.linkedin.com/in/ansesi-analytics" target="_blank" rel="noopener noreferrer">Perfil no LinkedIn<span class="oculto-visual"> (nova aba)</span></a></p></section>
+<section aria-labelledby="rod-mat"><h2 id="rod-mat">Sobre este material</h2><p>Apoio para quem já assistiu à aula de SSM. Caso, pessoas e unidade são fictícios, inspirados em contextos reais.</p><p>Não orienta alta, remédios ou tratamento e não substitui protocolos. Só o órgão competente declara infração.</p></section>
+<section aria-labelledby="rod-como"><h2 id="rod-como">Como foi feito</h2><p>Construído com a ajuda do Claude, inteligência artificial da Anthropic. A responsabilidade pelo conteúdo é do autor.</p><p>Versão para teste, dezembro de 2026.</p><p><a href="referencias.html">Referências</a><br><a href="sobre.html">Privacidade e acessibilidade</a></p></section>
+</div></footer>
+<div id="aviso" role="status" aria-live="polite"></div>
+<script src="estatico/referencias.js"></script>
+<script src="estatico/app.js"></script>
+</body>
+</html>

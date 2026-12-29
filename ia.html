@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tutorial de IA | Fora da caverna</title>
+<link rel="stylesheet" href="estatico/estilo.css">
+</head>
+<body data-pagina="ia">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo"><div class="faixa"><p class="marca"><a href="index.html">Fora da caverna</a></p><p class="selo">Exercício com dados fictícios</p>
+<nav aria-label="Principal"><ul><li><a href="index.html">Início</a></li><li><a href="caverna.html">A caverna</a></li><li><a href="ssm.html">Entenda a SSM</a></li><li><a href="caso.html">Exemplo: a alta</a></li><li><a href="guia.html">Guia prático</a></li><li><a href="figura.html">Exercício</a></li><li><a href="ia.html" aria-current="page">Tutorial de IA</a></li><li><a href="referencias.html">Referências</a></li><li><a href="sobre.html">Privacidade e acessibilidade</a></li></ul></nav></div></header>
+<main id="conteudo" tabindex="-1">
+
+<h1>Figura rica com ajuda de IA</h1>
+<p class="abre">A inteligência artificial pode ajudar a rever o texto e a encontrar o que falta. Quem conhece o setor é você.</p>
+<div class="alerta"><h2>Três regras antes de usar</h2><ol><li>Use apenas a ferramenta autorizada pela sua instituição.</li><li>Use só a situação fictícia do exercício. Nunca informe nomes, dados de pacientes ou documentos internos.</li><li>Confira tudo. A IA pode inventar leis, números e fontes.</li></ol></div>
+<h2>Como escrever o pedido</h2>
+<ol><li><strong>Papel:</strong> diga como a IA deve agir.</li><li><strong>Situação:</strong> conte o problema, sem propor solução.</li><li><strong>Elementos:</strong> liste pessoas, falas, conflitos e riscos.</li><li><strong>Limites:</strong> peça que ela não invente e que pergunte quando faltar algo.</li><li><strong>Formato:</strong> diga como quer a resposta.</li></ol>
+<div class="compara"><div><h3>Pedido fraco</h3><p>“Faça uma figura rica do meu setor.”</p><p class="dica">Falta situação, pessoas e limites. A IA vai inventar.</p></div><div><h3>Pedido perigoso</h3><p>“O paciente [nome], do leito [número], teve alta e voltou...”</p><p class="dica">Expõe dado de saúde. Troque por “uma pessoa idosa que teve alta”.</p></div></div>
+<h2>Seu pedido pronto</h2><p>O texto abaixo usa o que você escreveu na <a href="figura.html">figura rica</a>. Se estiver vazia, ele usa o caso fictício de Seu Benedito. Nada é enviado: você copia e decide onde usar.</p>
+<div class="campo"><label for="tarefa">O que você quer da IA?</label><select id="tarefa"><option value="rever">Encontrar o que falta na minha figura</option><option value="visoes">Mostrar visões de mundo diferentes</option><option value="imagem">Criar um desenho ilustrativo</option></select></div>
+<div class="campo"><label for="pedido">Pedido para copiar</label><textarea id="pedido" rows="16" readonly></textarea></div>
+<p><button type="button" class="botao" id="copiar-pedido">Copiar pedido</button></p>
+<h2>Antes de aceitar a resposta</h2><ul><li>Ela descreve a situação ou já empurra uma solução?</li><li>Alguma pessoa importante ficou sem voz?</li><li>As leis citadas existem? Abra a fonte oficial.</li><li>Há culpa em uma pessoa? Troque pelo processo.</li><li>Se for imagem: o texto está certo e há uma descrição para quem não vê?</li></ul>
+</main>
+<footer class="rodape"><div class="faixa-rodape">
+<section aria-labelledby="rod-autor"><h2 id="rod-autor">Responsável pelo conteúdo</h2><p><strong>Antonio Sergio da Silva</strong></p><p>Médico (CRM-SP 76854), administrador (CRA-SP 5-000065) e estatístico (CONRE-3 11348). Doutorando em Engenharia de Produção na UFF.</p><p><a href="https://www.linkedin.com/in/ansesi-analytics" target="_blank" rel="noopener noreferrer">Perfil no LinkedIn<span class="oculto-visual"> (nova aba)</span></a></p></section>
+<section aria-labelledby="rod-mat"><h2 id="rod-mat">Sobre este material</h2><p>Apoio para quem já assistiu à aula de SSM. Caso, pessoas e unidade são fictícios, inspirados em contextos reais.</p><p>Não orienta alta, remédios ou tratamento e não substitui protocolos. Só o órgão competente declara infração.</p></section>
+<section aria-labelledby="rod-como"><h2 id="rod-como">Como foi feito</h2><p>Construído com a ajuda do Claude, inteligência artificial da Anthropic. A responsabilidade pelo conteúdo é do autor.</p><p>Versão para teste, dezembro de 2026.</p><p><a href="referencias.html">Referências</a><br><a href="sobre.html">Privacidade e acessibilidade</a></p></section>
+</div></footer>
+<div id="aviso" role="status" aria-live="polite"></div>
+<script src="estatico/referencias.js"></script>
+<script src="estatico/app.js"></script>
+</body>
+</html>
