@@ -96,6 +96,30 @@ window.REFS=[
   "g": "n"
  },
  {
+  "id": "n-cem",
+  "t": "CFM. Resolução nº 2.217/2018. Código de Ética Médica.",
+  "u": "https://portal.cfm.org.br/images/PDF/cem2019.pdf",
+  "g": "n"
+ },
+ {
+  "id": "n-2077",
+  "t": "CFM. Resolução nº 2.077/2014. Serviços hospitalares de urgência e emergência.",
+  "u": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2014/2077_2014.pdf",
+  "g": "n"
+ },
+ {
+  "id": "n-cdc",
+  "t": "BRASIL. Lei nº 8.078, de 11 de setembro de 1990. Código de Defesa do Consumidor.",
+  "u": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+  "g": "n"
+ },
+ {
+  "id": "n-cc",
+  "t": "BRASIL. Lei nº 10.406, de 10 de janeiro de 2002. Código Civil.",
+  "u": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+  "g": "n"
+ },
+ {
   "id": "n-hei",
   "t": "HEIFETZ, R. A.; LAURIE, D. L. The work of leadership. Harvard Business Review, v. 75, n. 1, p. 124-134, 1997.",
   "u": "https://pubmed.ncbi.nlm.nih.gov/10174450/",
@@ -105,6 +129,12 @@ window.REFS=[
   "id": "n-kit",
   "t": "KITZINGER, J. Qualitative research: introducing focus groups. BMJ, v. 311, n. 7000, p. 299-302, 1995.",
   "u": "https://doi.org/10.1136/bmj.311.7000.299",
+  "g": "n"
+ },
+ {
+  "id": "n-mer",
+  "t": "MERTON, R. K.; KENDALL, P. L. The focused interview. American Journal of Sociology, v. 51, n. 6, p. 541-557, 1946.",
+  "u": "https://doi.org/10.1086/219886",
   "g": "n"
  },
  {

@@ -350,7 +350,7 @@
     if (v('sombra', d)) { const z = no('p', '', s); no('strong', 'A sombra, frase que todos repetem: ', z); z.append(v('sombra', d)); }
     const q = no('p', '', s); no('strong', 'A pergunta que ninguém fez: ', q); q.append(v('porque', d) || NADA);
     tabela(s, 'As seis perguntas do CATWOE', ['Letra', 'Pergunta', 'Resposta'], catwoe(d));
-    const r = no('p', '', s, 'frase'); no('span', 'A mudança em uma frase: ', r); r.append(temFrase(d) ? frase(d) : NADA);
+    const r = no('p', '', s, 'frase'); no('span', 'Definição-raiz, a mudança em uma frase: ', r); r.append(temFrase(d) ? frase(d) : NADA);
     s = sec('d-depois', 'A figura rica depois da mudança'); fig(s, true);
     s = sec('d-quadro', 'Quadro comparativo do ambiente externo');
     no('p', 'O grupo não controla o ambiente externo, mas pode reduzir o risco que ele traz.', s);
@@ -365,7 +365,7 @@
   }
   function textoTudo(d) {
     const p = l => l.map(x => x.join(': ')).join('\n');
-    return ['MEU EXERCÍCIO DE SSM', AVISO, 'FIGURA RICA DE HOJE\n' + textoDescricao(d, false), 'CATWOE\nA pergunta que ninguém fez: ' + (v('porque', d) || NADA) + '\n' + p(catwoe(d).map(x => [x[0], x[2]])) + '\nA mudança em uma frase: ' + (temFrase(d) ? frase(d) : NADA), 'FIGURA RICA DEPOIS\n' + textoDescricao(d, true),
+    return ['MEU EXERCÍCIO DE SSM', AVISO, 'FIGURA RICA DE HOJE\n' + textoDescricao(d, false), 'CATWOE\nA pergunta que ninguém fez: ' + (v('porque', d) || NADA) + '\n' + p(catwoe(d).map(x => [x[0], x[2]])) + '\nDefinição-raiz, a mudança em uma frase: ' + (temFrase(d) ? frase(d) : NADA), 'FIGURA RICA DEPOIS\n' + textoDescricao(d, true),
       'QUADRO COMPARATIVO DO AMBIENTE EXTERNO\n' + (quadro(d).map(x => x.map((y, i) => (i ? CAB_Q[i] + ': ' : '') + y).join('\n')).join('\n\n') || NADA), 'COMO TESTAR\n' + p(plano(d)), 'REFERÊNCIAS\n' + (window.REFS || []).filter(x => x.g === 'm' || x.id === 'n-lgpd').map(x => x.t + (x.u ? ' ' + x.u : '')).join('\n'), CREDITO].join('\n\n');
   }
   const imprimir = nome => { const t = document.title; document.title = nome; window.print(); document.title = t; };
@@ -410,7 +410,13 @@
       const s = { caso: dados.casoFim ? 'Concluído' : '', projeto: feitas() ? feitas() + ' de ' + PARTES.length + ' partes prontas' : '' };
       $$('[data-estado]').forEach(e => { e.textContent = s[e.dataset.estado]; });
     },
-    caverna() {},
+    aula() {}, caverna() {}, antes() {}, normas() {}, mudanca() {},
+    comparar() {
+      const b = $$('[data-troca]'), q = $$('[data-quadro]');
+      const ir = n => { b.forEach((x, i) => { x.setAttribute('aria-pressed', String(i === n)); x.classList.toggle('claro', i !== n); }); q.forEach((x, i) => { x.hidden = i !== n; }); };
+      b.forEach((x, i) => x.addEventListener('click', () => { const r = $('.rolagem', q.find(y => !y.hidden)).scrollLeft; ir(i); $('.rolagem', q[i]).scrollLeft = r; })); ir(0);
+      const h = location.hash && document.getElementById(location.hash.slice(1)); if (h) setTimeout(() => h.scrollIntoView({ behavior: 'instant' }), 60);
+    },
     guia() {
       const s = $('#area'), a = () => AREAS[s.value], de = x => 'De ' + x[2] + ' para ' + x[3];
       AREAS.forEach((x, i) => { no('option', x[0], s).value = i; });
